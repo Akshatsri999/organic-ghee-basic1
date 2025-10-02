@@ -35,3 +35,5 @@ mongoose.connect("mongodb://127.0.0.1/restorent",()=>{
 app.listen(5656,()=>{
     console.log('server is start..')
 })
+
+//app updated
